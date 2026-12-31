@@ -5,13 +5,13 @@
 Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/OT and digital/IT** — building industrial automation systems, custom robots, computer vision platforms, and real-time 3D digital twins for smart factories.
 
 - 🌍 I'm based in **Bangkok / Ratchaburi, Thailand**
-- 🎓 B.Eng. Computer Engineering, **KMUTT** *(Expected Graduation: June 2027 · GPAX 3.11)* · **Teaching Assistant** (`CPE112`, `CPE231`, `CVE100`)
+- 🎓 B.Eng. Computer Engineering, **KMUTT** *(Expected Graduation: June 2027 · GPAX 3.11)* ·
 - 💼 Former **Digital & Operation Improvement Engineer Intern** at **SCGC Rayong** *(Excellent Internship Program 2026)* & **Production Engineering Intern** at **KMUTT Engineering Workshop** *(2025)*
-- 🖥️ See my **[Resume (PDF)](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)** & **[Engineering Portfolio](https://www.canva.com/d/Vte6KOm8XcYM09k)**
+- 🖥️ See my **[Resume (PDF)](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)**
 - ✉️ You can contact me at **[cchnthay@gmail.com](mailto:cchnthay@gmail.com)**
 - 🧠 Currently building a **Custom 4-Axis Delta Robot & 3D Digital Twin**, **Coaxial Swerve Drive**, **ABU Robocon 2026** robot (`ROS 2 Jazzy`), and **AI Gold Store Threat Detection**
 - 🏆 **1st Runner-up & Popular Vote** at *Advantech AIoT InnoWorks 2026*
-- 🏆 National Awards at *ABU Robocon & TPA Robot Championships 2024* *(Team RC Modracle)*
+- 🏆 **National Awards** at *ABU Robocon & TPA Robot Championships 2024* *(Team RC Modracle)*
 - 💬 Ask me about **Robotics, ROS 2, Digital Twins, Computer Vision, PLC / Industrial Automation, and Smart Factory Systems!**
 
 ### Tech Stack & Engineering Tools
