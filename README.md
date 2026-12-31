@@ -10,7 +10,8 @@ Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/O
 - 🖥️ See my **[Resume (PDF)](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)** & **[Engineering Portfolio](https://www.canva.com/d/Vte6KOm8XcYM09k)**
 - ✉️ You can contact me at **[cchnthay@gmail.com](mailto:cchnthay@gmail.com)**
 - 🧠 Currently building a **Custom 4-Axis Delta Robot & 3D Digital Twin**, **Coaxial Swerve Drive**, **ABU Robocon 2026** robot (`ROS 2 Jazzy`), and **AI Gold Store Threat Detection**
-- 🏆 **1st Runner-up & Popular Vote** at *Advantech AIoT InnoWorks 2026* · National Awards at *ABU Robocon & TPA Robot Championships* *(Team RC Modracle)*
+- 🏆 **1st Runner-up & Popular Vote** at *Advantech AIoT InnoWorks 2026*
+- 🏆 National Awards at *ABU Robocon & TPA Robot Championships 2024* *(Team RC Modracle)*
 - 💬 Ask me about **Robotics, ROS 2, Digital Twins, Computer Vision, PLC / Industrial Automation, and Smart Factory Systems!**
 
 ### Tech Stack & Engineering Tools
