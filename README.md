@@ -74,10 +74,3 @@ Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/O
   <img src="https://img.shields.io/github/followers/tangIwza?style=for-the-badge&color=00A8E8&labelColor=181717" alt="GitHub Followers" />
 </p>
 
-### My GitHub Stats
-
-<p align="left">
-  <a href="https://github.com/tangIwza">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=tangIwza&theme=dark&hide_border=false&ring=00A8E8&fire=00A8E8&currStreakLabel=00A8E8&background=151515" alt="Chonathun's GitHub Streak" />
-  </a>
-</p>
