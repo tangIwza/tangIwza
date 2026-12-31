@@ -17,15 +17,19 @@ Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/O
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,react,nestjs,fastapi,threejs,unity,ros,linux,ubuntu,arduino,mysql,firebase,tailwind,git,github,vscode,figma&perline=10" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,tailwind,nestjs,fastapi,mysql,postgres,firebase,supabase,threejs,unity,ros,linux,ubuntu,arduino,raspberrypi,git,github,vscode,figma,ps,ai&perline=13" alt="Tech Stack Icons" />
   </a>
 </p>
 
 <p align="left">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
+  <img src="https://img.shields.io/badge/YOLO-Computer_Vision-111F68?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" alt="Adobe Lightroom" />
   <img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2 Jazzy" />
   <img src="https://img.shields.io/badge/SOLIDWORKS-CAD_%26_Sheet_Metal-DA291C?style=for-the-badge" alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/PLC-Mitsubishi_%7C_Siemens-009999?style=for-the-badge" alt="PLC" />
-  <img src="https://img.shields.io/badge/Computer_Vision-YOLO_%7C_OpenCV-00A8E8?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
   <img src="https://img.shields.io/badge/Digital_Twin-RoboDK_%7C_FlexSim_%7C_Three.js-3A3A3A?style=for-the-badge" alt="Digital Twin" />
   <img src="https://img.shields.io/badge/Industrial_Robots-Dobot_MG400_%7C_UR_Cobot_%7C_Delta-595959?style=for-the-badge" alt="Industrial Robots" />
 </p>
