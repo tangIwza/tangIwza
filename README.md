@@ -5,7 +5,7 @@
 Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/OT and digital/IT** — building industrial automation systems, custom robots, computer vision platforms, and real-time 3D digital twins for smart factories.
 
 - 🌍 I'm based in **Bangkok / Ratchaburi, Thailand**
-- 🎓 B.Eng. Computer Engineering, **KMUTT** *(Expected Graduation: June 2027 · GPAX 3.11)* ·
+- 🎓 B.Eng. Computer Engineering, **KMUTT** *(Expected Graduation: June 2027 · GPAX 3.11)*
 - 💼 Former **Digital & Operation Improvement Engineer Intern** at **SCGC Rayong** *(Excellent Internship Program 2026)* & **Production Engineering Intern** at **KMUTT Engineering Workshop** *(2025)*
 - 🖥️ See my **[Resume (PDF)](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)**
 - ✉️ You can contact me at **[cchnthay@gmail.com](mailto:cchnthay@gmail.com)**
