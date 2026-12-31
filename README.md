@@ -7,7 +7,7 @@ Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/O
 - 🌍 I'm based in **Bangkok / Ratchaburi, Thailand**
 - 🎓 B.Eng. Computer Engineering, **KMUTT** *(Expected Graduation: June 2027 · GPAX 3.11)* · **Teaching Assistant** (`CPE112`, `CPE231`, `CVE100`)
 - 💼 Former **Digital & Operation Improvement Engineer Intern** at **SCGC Rayong** *(Excellent Internship Program 2026)* & **Production Engineering Intern** at **KMUTT Engineering Workshop** *(2025)*
-- 🖥️ See my **[Engineering Portfolio](https://www.canva.com/d/Vte6KOm8XcYM09k)** & **[Resume](https://www.canva.com/d/xEf1G3YwMlALtZ6)**
+- 🖥️ See my **[Resume (PDF)](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)** & **[Engineering Portfolio](https://www.canva.com/d/Vte6KOm8XcYM09k)**
 - ✉️ You can contact me at **[cchnthay@gmail.com](mailto:cchnthay@gmail.com)**
 - 🧠 Currently building a **Custom 4-Axis Delta Robot & 3D Digital Twin**, **Coaxial Swerve Drive**, **ABU Robocon 2026** robot (`ROS 2 Jazzy`), and **AI Gold Store Threat Detection**
 - 🏆 **1st Runner-up & Popular Vote** at *Advantech AIoT InnoWorks 2026* · National Awards at *ABU Robocon & TPA Robot Championships* *(Team RC Modracle)*
@@ -54,6 +54,9 @@ Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/O
   </a>
   <a href="mailto:cchnthay@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-cchnthay@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Resume-View_PDF-595959?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" />
   </a>
   <a href="https://www.canva.com/d/Vte6KOm8XcYM09k" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-View_A4_Deck-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Portfolio" />
