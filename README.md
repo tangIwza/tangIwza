@@ -7,7 +7,7 @@ Computer Engineering undergraduate at **KMUTT** focused on bridging **hardware/O
 - 🌍 I'm based in **Bangkok / Ratchaburi, Thailand**
 - 🎓 B.Eng. Computer Engineering, **KMUTT** *(Expected Graduation: June 2027 · GPAX 3.11)*
 - 💼 Former **Digital & Operation Improvement Engineer Intern** at **SCGC Rayong** *(Excellent Internship Program 2026)* & **Production Engineering Intern** at **KMUTT Engineering Workshop** *(2025)*
-- 🖥️ See my **[Resume (PDF)](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)**
+- 🖥️ See my **[Resume](https://github.com/tangIwza/tangIwza/blob/main/Resume_Chonathun_Cheepsathis.pdf)**
 - ✉️ You can contact me at **[cchnthay@gmail.com](mailto:cchnthay@gmail.com)**
 - 🧠 Currently building a **Custom 4-Axis Delta Robot & 3D Digital Twin**, **Coaxial Swerve Drive**, **ABU Robocon 2026** robot (`ROS 2 Jazzy`), and **AI Gold Store Threat Detection**
 - 🏆 **1st Runner-up & Popular Vote** at *Advantech AIoT InnoWorks 2026*
